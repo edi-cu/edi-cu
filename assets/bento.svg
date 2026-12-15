@@ -32,7 +32,7 @@
 <g><rect x="374" y="0" width="626" height="300" rx="22" fill="url(#tile)" stroke="#A78BFA" stroke-opacity="0.16"/><rect x="396" y="0.5" width="582" height="1" fill="#C4B5FD" fill-opacity="0.35"/><g clip-path="url(#kb)"><rect x="374" y="0" width="626" height="46" fill="#10151F"/><line x1="374" y1="46" x2="1000" y2="46" stroke="#A78BFA" stroke-opacity="0.12"/>
 <circle cx="402" cy="23" r="6" fill="#FF5F57"/><circle cx="424" cy="23" r="6" fill="#FEBC2E"/><circle cx="446" cy="23" r="6" fill="#28C840"/>
 <text x="520" y="27" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#4B5563">~/edi — zsh</text>
-<circle cx="790" cy="26" r="4" fill="#34D399"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="790" cy="24" r="4" fill="#34D399"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
 <text x="980" y="27" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6B7280">open to junior frontend work</text>
 <g font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="15">
 <text x="402" y="96" fill="#A78BFA" clip-path="url(#t0)">$ whoami</text>
