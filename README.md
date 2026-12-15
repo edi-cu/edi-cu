@@ -19,6 +19,19 @@
 I build small, fast, sharp interfaces. Clean code, deliberate details, no bloat.
 Every bug is a boss fight; every fix is a level up.
 
+```ts
+const edi = {
+  role: "Frontend Developer",
+  education: "Computer Engineering",
+  philosophy: [
+    "Pixel-level attention to UI",
+    "Mastering the core before frameworks",
+    "Smooth animations & dark aesthetics",
+  ],
+  site: "https://edi-core.cv", // portfolio with a skill tree, a cat and a secret terminal
+};
+```
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## The skill tree
@@ -34,33 +47,6 @@ My site has a skill tree. This is the same one, live on GitHub. I do not skip le
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
-
-## Work
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**[edi-core.cv](https://edi-core.cv)** · [code](https://github.com/edi-cu/edi-cu.github.io)
-
-My portfolio. A game-themed site with a skill tree, a cat you can pet, a secret terminal, English and Persian pages, and a dark purple look.
-
-`html` `css` `js`
-
-</td>
-<td valign="top" width="50%">
-
-**[edi-cu](https://github.com/edi-cu/edi-cu)**
-
-This page. The banner, the skill tree, the colors and the cat are all hand-made SVG.
-
-`markdown` `svg`
-
-</td>
-</tr>
-</table>
-
-<sub>More on the way. The showcase on my site gets its first entries soon.</sub>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
