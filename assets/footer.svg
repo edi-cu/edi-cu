@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Made with love and a little cat magic. EDI 2026">
-<defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4C1D95"/><stop offset="0.5" stop-color="#7C3AED"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
-<path fill="url(#w)" fill-opacity="0.25"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 60 Q125 30 250 60 T500 60 T750 60 T1000 60 V120 H0Z;M0 60 Q125 90 250 60 T500 60 T750 60 T1000 60 V120 H0Z;M0 60 Q125 30 250 60 T500 60 T750 60 T1000 60 V120 H0Z"/></path>
-<path fill="url(#w)" fill-opacity="0.45"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 75 Q125 100 250 75 T500 75 T750 75 T1000 75 V120 H0Z;M0 75 Q125 50 250 75 T500 75 T750 75 T1000 75 V120 H0Z;M0 75 Q125 100 250 75 T500 75 T750 75 T1000 75 V120 H0Z"/></path>
-<text x="500" y="72" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" letter-spacing="3" fill="#EDE9FE">MADE WITH LOVE AND A LITTLE CAT MAGIC</text>
-<text x="500" y="98" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" letter-spacing="3" fill="#C4B5FD" fill-opacity="0.8">EDI © 2026</text>
-</svg>
