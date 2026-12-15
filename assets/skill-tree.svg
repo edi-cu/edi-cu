@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-label="EDI skill tree: HTML and CSS playing now, Git and GitHub in progress, JavaScript next, React, Node and full-stack locked">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0D1117"/><stop offset="100%" stop-color="#120F1C"/></linearGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EDE9FE"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#A78BFA" stop-opacity="0.45"/><stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A78BFA" stroke-opacity="0.06"/></pattern>
+<clipPath id="f"><rect width="960" height="330" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#f)">
+<rect width="960" height="330" fill="url(#bg)"/><rect width="960" height="330" fill="url(#grid)"/>
+<circle cx="110" cy="170" r="160" fill="url(#glow)" opacity="0.5"/>
+<text x="36" y="48" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" letter-spacing="4" fill="#C4B5FD">SKILL TREE</text>
+<text x="924" y="48" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6B7280">core first, then frameworks</text>
+<line x1="36" y1="62" x2="924" y2="62" stroke="#A78BFA" stroke-opacity="0.18"/>
+<line x1="154" y1="170" x2="214" y2="170" stroke="#A78BFA" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/></line>
+<line x1="302" y1="170" x2="362" y2="170" stroke="#A78BFA" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/></line>
+<line x1="450" y1="170" x2="510" y2="170" stroke="#374151" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+<line x1="598" y1="170" x2="658" y2="170" stroke="#374151" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+<line x1="746" y1="170" x2="806" y2="170" stroke="#374151" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+<text x="110" y="105" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#A78BFA">LV 01</text>
+<circle cx="110" cy="170" r="44" fill="none" stroke="#A78BFA" stroke-width="2"><animate attributeName="r" values="42;56;42" dur="2.6s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.6;0;0.6" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="110" cy="170" r="40" fill="none" stroke="#1F2937" stroke-width="5"/>
+<circle cx="110" cy="170" r="40" fill="none" stroke="url(#ring)" stroke-width="5" stroke-linecap="round" stroke-dasharray="175.9 251.3" transform="rotate(-90 110 170)"><animate attributeName="stroke-dasharray" values="0 251.3;175.9 251.3" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></circle>
+<circle cx="110" cy="170" r="32" fill="#161B26" stroke="#A78BFA" stroke-opacity="0.9"/>
+<text x="110" y="175" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#EDE9FE">HTML</text>
+<text x="110" y="232" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#E5E7EB">HTML · CSS</text>
+<text x="110" y="252" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#34D399">playing now  ·  70%</text>
+<text x="258" y="105" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#A78BFA">LV 02</text>
+<circle cx="258" cy="170" r="40" fill="none" stroke="#1F2937" stroke-width="5"/>
+<circle cx="258" cy="170" r="40" fill="none" stroke="url(#ring)" stroke-width="5" stroke-linecap="round" stroke-dasharray="100.5 251.3" transform="rotate(-90 258 170)"><animate attributeName="stroke-dasharray" values="0 251.3;100.5 251.3" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></circle>
+<circle cx="258" cy="170" r="32" fill="#161B26" stroke="#A78BFA" stroke-opacity="0.5"/>
+<text x="258" y="175" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#EDE9FE">GIT</text>
+<text x="258" y="232" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#E5E7EB">Git · GitHub</text>
+<text x="258" y="252" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#9CA3AF">in progress  ·  40%</text>
+<text x="406" y="105" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#A78BFA">LV 03</text>
+<circle cx="406" cy="170" r="40" fill="none" stroke="#1F2937" stroke-width="5"/>
+<circle cx="406" cy="170" r="40" fill="none" stroke="#A78BFA" stroke-width="5" stroke-linecap="round" stroke-dasharray="50.3 251.3" transform="rotate(-90 406 170)"><animate attributeName="stroke-dasharray" values="0 251.3;50.3 251.3" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></circle>
+<circle cx="406" cy="170" r="32" fill="#161B26" stroke="#A78BFA" stroke-opacity="0.5"/>
+<text x="406" y="175" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#EDE9FE">JS</text>
+<text x="406" y="232" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#E5E7EB">JavaScript</text>
+<text x="406" y="252" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#9CA3AF">next up  ·  20%</text>
+<text x="554" y="105" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#4B5563">LV 04</text>
+<circle cx="554" cy="170" r="32" fill="#0F131B" stroke="#2A3140" stroke-dasharray="4 4"/>
+<rect x="546" y="168" width="16" height="13" rx="2.5" fill="#374151"/><path d="M549 168 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#4B5563" stroke-width="2.2"/>
+<text x="554" y="232" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#6B7280">React · TS</text>
+<text x="554" y="252" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#4B5563">locked</text>
+<text x="702" y="105" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#4B5563">LV 05</text>
+<circle cx="702" cy="170" r="32" fill="#0F131B" stroke="#2A3140" stroke-dasharray="4 4"/>
+<rect x="694" y="168" width="16" height="13" rx="2.5" fill="#374151"/><path d="M697 168 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#4B5563" stroke-width="2.2"/>
+<text x="702" y="232" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#6B7280">Node · SQL</text>
+<text x="702" y="252" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#4B5563">locked</text>
+<text x="850" y="105" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="11" letter-spacing="2" fill="#4B5563">LV 06</text>
+<circle cx="850" cy="170" r="32" fill="#0F131B" stroke="#2A3140" stroke-dasharray="4 4"/>
+<rect x="842" y="168" width="16" height="13" rx="2.5" fill="#374151"/><path d="M845 168 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#4B5563" stroke-width="2.2"/>
+<text x="850" y="232" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#6B7280">Full-stack ship</text>
+<text x="850" y="252" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#4B5563">locked</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="110,108;258,108;258,108;110,108" keyTimes="0;0.45;0.55;1" dur="9s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="0" rx="4.5" ry="3.6" fill="#C4B5FD" fill-opacity="0.8"/>
+<circle cx="-4.6" cy="-5" r="1.9" fill="#C4B5FD" fill-opacity="0.8"/><circle cx="-1.5" cy="-6.4" r="1.9" fill="#C4B5FD" fill-opacity="0.8"/><circle cx="1.9" cy="-6.2" r="1.9" fill="#C4B5FD" fill-opacity="0.8"/><circle cx="4.8" cy="-4.4" r="1.9" fill="#C4B5FD" fill-opacity="0.8"/>
+</g>
+</g>
+<rect x="0.5" y="0.5" width="959" height="329" rx="18" fill="none" stroke="#A78BFA" stroke-opacity="0.25"/>
+</svg>

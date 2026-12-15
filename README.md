@@ -4,36 +4,36 @@
   <img src="./assets/banner.svg" width="100%" alt="EDI — Frontend Developer" />
 </a>
 
-[website](https://edi-core.cv) &nbsp;·&nbsp; [telegram](https://t.me/Edi_cu) &nbsp;·&nbsp; [x](https://x.com/_mobinz_) &nbsp;·&nbsp; [discord](https://discord.gg/pbYJfBNGqv) &nbsp;·&nbsp; [email](mailto:edicore.official@gmail.com)
+<br />
+
+[![Website](https://img.shields.io/badge/website-edi--core.cv-0D1117?style=for-the-badge&logo=google-chrome&logoColor=A78BFA&labelColor=161B22)](https://edi-core.cv)
+[![Telegram](https://img.shields.io/badge/telegram-Edi__cu-0D1117?style=for-the-badge&logo=telegram&logoColor=A78BFA&labelColor=161B22)](https://t.me/Edi_cu)
+[![X](https://img.shields.io/badge/x-@__mobinz__-0D1117?style=for-the-badge&logo=x&logoColor=A78BFA&labelColor=161B22)](https://x.com/_mobinz_)
+[![Discord](https://img.shields.io/badge/discord-community-0D1117?style=for-the-badge&logo=discord&logoColor=A78BFA&labelColor=161B22)](https://discord.gg/pbYJfBNGqv)
+[![Email](https://img.shields.io/badge/email-contact-0D1117?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=161B22)](mailto:edicore.official@gmail.com)
 
 </div>
 
-<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-I build small, fast, sharp interfaces. Clean code, deliberate details, no bloat. Every bug is a boss fight; every fix is a level up.
+I build small, fast, sharp interfaces. Clean code, deliberate details, no bloat.
+Every bug is a boss fight; every fix is a level up.
 
-<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## The skill tree
 
-My site has a skill tree. This is the same one, on GitHub.
-
-```text
-01  HTML · CSS        ▰▰▰▰▰▰▰▱▱▱  playing now
-02  Git · GitHub      ▰▰▰▰▱▱▱▱▱▱  in progress
-03  JavaScript        ▰▰▱▱▱▱▱▱▱▱  next up
-04  React · TS        ▱▱▱▱▱▱▱▱▱▱  locked
-05  Node · SQL        ▱▱▱▱▱▱▱▱▱▱  locked
-06  Full-stack ship   ▱▱▱▱▱▱▱▱▱▱  locked
-```
-
-I do not skip levels. The core first, then the framework.
+My site has a skill tree. This is the same one, live on GitHub. I do not skip levels: the core first, then the framework.
 
 <div align="center">
+<img src="./assets/skill-tree.svg" width="100%" alt="Skill tree: HTML and CSS playing now, Git and GitHub in progress, JavaScript next, React, Node and full-stack locked" />
+
+<br />
+
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,figma&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, VS Code, Figma" />
 </div>
 
-<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Work
 
@@ -43,7 +43,7 @@ I do not skip levels. The core first, then the framework.
 
 **[edi-core.cv](https://edi-core.cv)** · [code](https://github.com/edi-cu/edi-cu.github.io)
 
-My portfolio. A small game-themed site with a skill tree, English and Persian pages, and a dark purple look.
+My portfolio. A game-themed site with a skill tree, a cat you can pet, a secret terminal, English and Persian pages, and a dark purple look.
 
 `html` `css` `js`
 
@@ -52,7 +52,7 @@ My portfolio. A small game-themed site with a skill tree, English and Persian pa
 
 **[edi-cu](https://github.com/edi-cu/edi-cu)**
 
-This page. The banner, the colors and the cat are all hand-made here.
+This page. The banner, the skill tree, the colors and the cat are all hand-made SVG.
 
 `markdown` `svg`
 
@@ -62,7 +62,18 @@ This page. The banner, the colors and the cat are all hand-made here.
 
 <sub>More on the way. The showcase on my site gets its first entries soon.</sub>
 
-<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Now
+
+```text
+> quest      building one complete project at a time, not five half projects
+> studying   layout, type and motion in the browser
+> learning   JavaScript properly, before React
+> status     open to junior frontend roles and small freelance pages
+```
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Numbers
 
@@ -73,25 +84,28 @@ This page. The banner, the colors and the cat are all hand-made here.
 
 <img src="https://streak-stats.demolab.com?user=edi-cu&theme=transparent&hide_border=true&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=9CA3AF&dates=6B7280&currStreakNum=E5E7EB&sideNums=E5E7EB" alt="Commit streak" />
 
-</div>
-
 <br />
 
-## Now
+<img src="https://raw.githubusercontent.com/edi-cu/edi-cu/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 
-- Building one complete project at a time, not five half projects
-- Learning JavaScript properly, before React
-- Studying layout, type and motion in the browser
-- Open to junior frontend roles and small freelance pages
+</div>
+
+<details>
+<summary><b>فارسی</b></summary>
+
+<div dir="rtl" align="right">
+
+من EDI هستم؛ دانشجوی مهندسی کامپیوتر و توسعه‌دهنده‌ی فرانت‌اند. رابط‌های کوچک، سریع و تمیز می‌سازم، بدون هیچ چیز اضافه.
+هر باگ یک باس‌فایت است و هر رفع باگ یک لول‌آپ.
+
+الان روی HTML و CSS تمرکز دارم، بعدش Git و جاوااسکریپت. سایتم هم دو زبانه است: [edi-core.cv](https://edi-core.cv)
+
+</div>
+
+</details>
 
 <br />
 
 <div align="center">
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
-
-<sub>Made with 💜 and a little cat magic 🐈‍⬛</sub>
-
-**EDI © 2026**
-
+<img src="./assets/footer.svg" width="100%" alt="Made with love and a little cat magic. EDI © 2026" />
 </div>
