@@ -1,16 +1,16 @@
 <div align="center">
 
 <a href="https://edi-core.cv">
-  <img src="./assets/bento.svg" width="100%" alt="EDI, frontend developer. Learning today, creating tomorrow." />
+  <img src="./assets/arcade.svg" width="100%" alt="EDI, frontend developer. Player 1, level 01. Learning today, creating tomorrow. Open to work." />
 </a>
 
 <br />
 
-[![Website](https://img.shields.io/badge/website-0D1117?style=for-the-badge&logo=google-chrome&logoColor=A78BFA&labelColor=161B22)](https://edi-core.cv)
-[![Telegram](https://img.shields.io/badge/telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=A78BFA&labelColor=161B22)](https://t.me/Edi_cu)
-[![X](https://img.shields.io/badge/x-0D1117?style=for-the-badge&logo=x&logoColor=A78BFA&labelColor=161B22)](https://x.com/_mobinz_)
-[![Discord](https://img.shields.io/badge/discord-0D1117?style=for-the-badge&logo=discord&logoColor=A78BFA&labelColor=161B22)](https://discord.gg/pbYJfBNGqv)
-[![Email](https://img.shields.io/badge/email-0D1117?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=161B22)](mailto:edicore.official@gmail.com)
+<a href="https://edi-core.cv"><img height="30" src="https://img.shields.io/badge/Website-7C3AED?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://t.me/Edi_cu"><img height="30" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://x.com/_mobinz_"><img height="30" src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://discord.gg/pbYJfBNGqv"><img height="30" src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="mailto:edicore.official@gmail.com"><img height="30" src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br />
 
