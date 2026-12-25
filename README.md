@@ -12,11 +12,4 @@
 <a href="https://discord.gg/pbYJfBNGqv"><img height="30" src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="mailto:edicore.official@gmail.com"><img height="30" src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br />
-
-<img src="https://raw.githubusercontent.com/edi-cu/edi-cu/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
-
-<sub>I build small, fast, sharp interfaces. Clean code, deliberate details, no bloat.</sub>
-
 </div>
-
